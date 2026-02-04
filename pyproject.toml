@@ -1,0 +1,13 @@
+[project]
+name = "allio"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "dagster>=1.7,<2.0",
+    "dagster-dbt>=0.23,<1.0",
+    "dagster-webserver>=1.7,<2.0",
+    "dbt-snowflake>=1.8,<2.0",
+    "snowflake-connector-python>=3,<4",
+]

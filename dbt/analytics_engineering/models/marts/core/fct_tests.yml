@@ -1,0 +1,12 @@
+version: 2
+
+models:
+  - name: fct_order_items
+    columns:
+      - name: order_id
+        tests: [not_null]
+      - name: order_item_id
+        tests: [not_null]
+    tests:
+      - dbt_utils.unique_combination_of_columns:
+          combination_of_columns: ['order_id','order_item_id']

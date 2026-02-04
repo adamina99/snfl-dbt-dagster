@@ -1,0 +1,16 @@
+version: 2
+
+sources:
+  - name: olist_raw
+    database: DEV
+    schema: RAW
+    tables:
+      - name: OLIST_ORDERS
+      - name: OLIST_CUSTOMERS
+      - name: OLIST_ORDER_ITEMS
+      - name: OLIST_ORDER_PAYMENTS
+      - name: OLIST_ORDER_REVIEWS
+      - name: OLIST_PRODUCTS
+      - name: OLIST_SELLERS
+      - name: OLIST_GEOLOCATION
+      - name: OLIST_PRODUCT_CATEGORY_TRANSLATION
